@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RecipeJS - Your Functional Cooking Companion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M12 2a5 5 0 0 0-5 5v4.57a5 5 0 0 0-3 4.43v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3a5 5 0 0 0-3-4.43V7a5 5 0 0 0-5-5z'></path><path d='M9 21V9'></path><path d='M15 21V9'></path></svg>">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                <h1>🍳 RecipeJS</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#recipes">Recipes</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home">
+        <div class="hero-content">
+            <h2>Welcome to Your Functional Cooking Companion</h2>
+            <p>Discover delicious recipes, get cooking inspiration, and master the art of cooking with our curated collection of recipes from around the world.</p>
+            <a href="#recipes" class="btn-primary">Explore Recipes</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="filters" class="filters-section">
+            <div class="container">
+                <h2>Find Your Perfect Recipe</h2>
+                <div class="search-bar">
+                    <input type="text" id="search-input" placeholder="Search recipes or ingredients...">
+                    <button id="search-btn">🔍 Search</button>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="easy">Easy</button>
+                    <button class="filter-btn" data-filter="medium">Medium</button>
+                    <button class="filter-btn" data-filter="hard">Hard</button>
+                    <button class="filter-btn" data-filter="quick">Under 30 Min</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="recipes" class="recipes-section">
+            <div class="container">
+                <div id="recipe-container">
+                    <!-- Recipe cards will be rendered here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2>About RecipeJS</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p><strong>RecipeJS</strong> is your go-to functional cooking companion designed to make cooking accessible and enjoyable for everyone. Whether you're a beginner or an experienced chef, our app provides you with curated recipes from various cuisines worldwide.</p>
+                        <p>We believe that cooking should be both <em>functional</em> and <em>fun</em>. Each recipe is carefully crafted with step-by-step instructions, ingredient lists, and helpful tips to ensure your cooking experience is seamless.</p>
+                        <h3>Features:</h3>
+                        <ul>
+                            <li>🍲 Recipes from 8+ cuisines</li>
+                            <li>⚡ Quick filtering and search</li>
+                            <li>📱 Fully responsive design</li>
+                            <li>🏷️ Difficulty levels for all skill ranges</li>
+                        </ul>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Recipes</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Difficulty Levels</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">Cooking Fun</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>🍳 RecipeJS</h3>
+                    <p>Your Functional Cooking Companion</p>
+                </div>
+                <div class="footer-links">
+                    <div>
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#recipes">Recipes</a></li>
+                            <li><a href="#about">About</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#" onclick="alert('GitHub coming soon!')">GitHub</a></li>
+                            <li><a href="#" onclick="alert('Twitter coming soon!')">Twitter</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RecipeJS. Built with passion for cooking. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
